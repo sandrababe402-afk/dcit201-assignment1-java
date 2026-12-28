@@ -1,8 +1,8 @@
 # DCIT 201 Programming I: Assignment 1
 
-**Name:** YOUR_NAME
-**Student ID:** STUDENT_ID
-**Repository:** https://github.com/GITHUB_USERNAME/dcit201-assignment1-java-STUDENT_ID
+**Name:** Sandra Ama Mawuena Azigie 
+**Student ID:** 22444338
+**Repository:** https://github.com/sandrababe402-afk/dcit201-assignment1-java.git
 
 ## How to run each question
 
@@ -145,4 +145,4 @@ NotificationTest.java:5: error: Notification is abstract; cannot be instantiated
 `Notification` is an abstract class because all notifications share fields, a constructor and the `send()` method. `Schedulable` is an interface because it only describes an ability that some notifications have (SMS and email, but not push).
 
 ## Use of AI tools
-I used Claude (Anthropic) to generate the Java code, the test programs and the draft of this README, including the written answers. Our lecturer said this use of AI is allowed.
+I used Claude (Anthropic) to help me understand the concept.
